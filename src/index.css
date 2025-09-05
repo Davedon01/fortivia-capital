@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 200% 200%;
+  animation: gradient 6s ease infinite;
+}
+
+
+/* investment card animation  */
+.animated-color-gradient {
+  background: linear-gradient(-45deg, #f3f4f6, #d1d5db, #9ca3af, #6b7280);
+  background-size: 400% 400%;
+  animation: colorShift 14s ease infinite;
+}
+
+@keyframes colorShift {
+  0% {
+    background: linear-gradient(-45deg, #f3f4f6, #d1d5db, #9ca3af, #6b7280);
+  }
+  25% {
+    background: linear-gradient(-45deg, #e0f2fe, #bae6fd, #93c5fd, #64748b); /* soft blues */
+  }
+  50% {
+    background: linear-gradient(-45deg, #ecfdf5, #a7f3d0, #65c6c8, #4b5563); /* mint/green */
+  }
+  75% {
+    background: linear-gradient(-45deg, #f3f4f6, #cbd5e1, #60a5fa, #2563eb); /* blue accent */
+  }
+  100% {
+    background: linear-gradient(-45deg, #f3f4f6, #d1d5db, #9ca3af, #6b7280);
+  }
+}
+
+/* end of investment card animation */
+
+/* Investment info and card animation */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fadeInLeft {
+  animation: fadeInLeft 1s ease-out forwards;
+}
+
+.animate-fadeInRight {
+  animation: fadeInRight 1s ease-out forwards;
+}
+/* End of investment info and card animation */
+
